@@ -1,5 +1,5 @@
-****# Airbnb-Clone
-# 🏡 Airbnb UI Clone (React)********
+# Airbnb-Clone
+# 🏡 Airbnb UI Clone (React)
 
 A modern and responsive **Airbnb-inspired UI clone** built using **React.js**.  
 This project focuses on **pixel-perfect design**, smooth interactions, and clean component-based architecture — ideal for frontend practice and portfolio showcase.
